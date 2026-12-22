@@ -1,17 +1,20 @@
-## Cryologger
+<p align="center">
+<img src="images/hero.webp" width="100%" alt="Open-source instruments for ice on the move: an ice island surrounded by sea ice at sunrise">
+</p>
 
-Welcome to the Cryologger GitHub repository.
+Cryologger develops low-cost, open-source instruments for monitoring glaciers, icebergs, sea ice, and anything else with a tendency to wander.
 
-The Cryologger project is an open-source initiative focused on reducing barriers to scientific research by providing cost-effective solutions for environmental monitoring. The project aims to lower research costs, encourage the adoption of open-source technologies, and drive innovation, particularly within the polar science community. The technology developed through Cryologger is designed to help researchers collect reliable data in remote and challenging environments.
+<p align="center">
+<a href="https://github.com/cryologger/glacier-velocity-tracker"><img src="images/gvt.webp" width="49.5%" alt="Glacier Velocity Tracker"></a>
+<a href="https://github.com/cryologger/ice-tracking-beacon"><img src="images/itb.webp" width="49.5%" alt="Ice Tracking Beacon"></a>
+</p>
 
-For questions or additional information, please contact [Adam Garbo](mailto:adam@cryologger.org), the creator and driving force behind Cryologger.
-<!--
+**[Glacier Velocity Tracker](https://github.com/cryologger/glacier-velocity-tracker)** measures how fast glaciers flow, using high-precision GNSS. Read the [paper in the *Journal of Glaciology*](https://doi.org/10.1017/jog.2026.10238).
 
-**Here are some ideas to get you started:**
+**[Ice Tracking Beacon](https://github.com/cryologger/ice-tracking-beacon)** follows drifting ice by satellite. See [where the beacons are now](https://www.cryologger.org/data/itb), or read about the [ice island that broke up beneath two of them](https://www.cryologger.org/blog/2026-09-uottawa-petermann).
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+---
+
+Cryologger was founded by Adam Garbo, who creates, designs, and maintains its instruments.
+
+**[cryologger.org](https://cryologger.org)** | **[adam@cryologger.org](mailto:adam@cryologger.org)**
